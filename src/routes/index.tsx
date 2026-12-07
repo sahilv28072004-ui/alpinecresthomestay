@@ -229,6 +229,16 @@ function HomePage() {
                 <WhatsAppLink message={WA.general}>WhatsApp Booking</WhatsAppLink>
               </motion.div>
 
+              <motion.p
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="mt-4 flex items-center gap-2 text-sm font-medium text-sand/90"
+              >
+                <Phone className="h-4 w-4 text-sand/80" />
+                <span>+91 78766 11675</span>
+              </motion.p>
+
               <motion.ul
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
