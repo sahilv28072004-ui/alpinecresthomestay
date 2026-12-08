@@ -272,14 +272,15 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "kufri-vs-shimla",
-    title: "Kufri vs Shimla: Which Place Should You Stay In?",
+    title: "Kufri vs Shimla (2026): Which Is Better? Crowds, Snow & Where to Stay",
     excerpt:
-      "Shimla and Kufri offer very different experiences. Here is a practical comparison to help you choose where to base your Himachal trip.",
+      "Kufri vs Shimla — compare snow, crowds, views & stay prices. Plus why staying between both in peaceful Kathot, Theog (₹2,300/night with meals) beats crowded hotels.",
     date: "2025-09-05",
     readTime: "6 min read",
     relatedLinks: [
-      { to: "/homestay-at-kufri", label: "Homestay at Kufri" },
-      { to: "/homestay-at-shimla", label: "Homestay at Shimla" },
+      { to: "/homestay-near-kufri", label: "Homestay Near Kufri" },
+      { to: "/homestay-near-shimla", label: "Homestay Near Shimla" },
+      { to: "/homestay-in-kathot", label: "Homestay in Kathot, Theog" },
       { to: "/rooms", label: "Rooms at Alpine Crest" },
     ],
     body: [

@@ -26,17 +26,17 @@ import { BookingForm } from "@/components/site/BookingForm";
 export const Route = createFileRoute("/homestay-in-kathot")({
   head: () => ({
     meta: [
-      { title: "Homestay in Kathot, Theog | Mountain View Homestay in Kathot" },
+      { title: "Alpine Crest Homestay, Kathot (Theog) | ₹2,300/Night With Meals & Views" },
       {
         name: "description",
         content:
-          "Looking for a homestay in Kathot? Alpine Crest Homestay is a peaceful mountain view homestay in Kathot, near Theog. Apple orchards, private balconies, home-cooked Himachali food & free parking.",
+          "Book Alpine Crest Homestay in Village Kathot, Theog — 25 mins from Kufri & 1 hr from Shimla. Private sunrise balconies, home-cooked Himachali meals, free parking & Wi-Fi.",
       },
-      { property: "og:title", content: "Homestay in Kathot, Theog | Mountain View Stay in Kathot" },
+      { property: "og:title", content: "Alpine Crest Homestay, Kathot (Theog) | ₹2,300/Night With Meals & Views" },
       {
         property: "og:description",
         content:
-          "Stay in Kathot near Theog. Mountain view homestay surrounded by apple orchards with private balconies, free parking, and home-cooked meals.",
+          "Book Alpine Crest Homestay in Village Kathot, Theog — 25 mins from Kufri & 1 hr from Shimla. Private sunrise balconies, home-cooked Himachali meals, free parking & Wi-Fi.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.alpinecresthomestay.com/homestay-in-kathot/" },

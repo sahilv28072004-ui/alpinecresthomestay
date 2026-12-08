@@ -3,6 +3,7 @@ import { CalendarDays, Clock, ArrowLeft, ArrowRight } from "lucide-react";
 import { pageMeta, WA, breadcrumbSchema } from "@/lib/site";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { WhatsAppLink } from "@/components/site/WhatsAppLink";
+import { CallLink } from "@/components/site/CallLink";
 import { getArticle, allBlogArticles } from "@/lib/content";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -77,19 +78,23 @@ function BlogArticlePage() {
           ))}
         </div>
 
-        <div className="mt-12 max-w-3xl rounded-2xl border border-border bg-card p-6 shadow-soft">
-          <h2 className="text-2xl">Plan your stay</h2>
+        <div className="mt-12 max-w-3xl rounded-2xl border border-pine/20 bg-card p-6 shadow-soft">
+          <p className="eyebrow">Stay Between Shimla, Kufri &amp; Narkanda</p>
+          <h2 className="mt-1 text-2xl">Book Alpine Crest Homestay, Kathot (Theog)</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            If this guide was useful, consider staying with us. Alpine Crest Homestay is a peaceful
-            mountain base near Theog, with easy access to all the destinations above.
+            Skip crowded hotel strips. Stay in a quiet mountain-view room in Village Kathot — 25
+            mins from Kufri and 1 hour from Shimla. Rooms start at{" "}
+            <strong className="text-foreground">₹2,300/night</strong> with home-cooked breakfast
+            &amp; dinner, free parking, and Wi-Fi.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
-            <WhatsAppLink message={WA.general}>Check Availability</WhatsAppLink>
+            <WhatsAppLink message={WA.general}>Check Availability on WhatsApp</WhatsAppLink>
+            <CallLink variant="outline">Call +91 78766 11675</CallLink>
             <Link
               to="/rooms"
               className="inline-flex items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold hover:bg-secondary"
             >
-              View Rooms
+              View Rooms &amp; Tariff
             </Link>
           </div>
         </div>
